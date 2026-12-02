@@ -21,7 +21,7 @@
 #ifndef ethernet_h_
 #define ethernet_h_
 
-#if !defined(IS_HAVE_ETHERNET)
+#if !defined(IS_HAVE_ETHERNET) && !defined(NI_HAVE_ETHERNET)
 #error "This PLC is not compatible with Ethernet."
 #endif
 
